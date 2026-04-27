@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CourseRegistrationApp</string>
+    <string name="course_registration">Course Registration</string>
+    <string name="select_course">Select Course</string>
+    <string name="student_id">Student ID</string>
+    <string name="enter_student_id">Enter Student ID</string>
+    <string name="register">Register</string>
+    <string name="confirmation_title">Confirmation</string>
+    <string name="registration_confirmation">Registration Confirmation</string>
+    <string name="go_back">Go Back</string>
+    <string name="invalid_student_id">Please enter a valid Student ID (at least 3 characters)</string>
+    <string name="select_course_prompt">Please select a course</string>
+    <string name="confirmation_format">Student ID: %1$s\n\nSuccessfully registered for:\n%2$s</string>
+</resources>
